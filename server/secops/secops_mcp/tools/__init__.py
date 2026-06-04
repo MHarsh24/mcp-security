@@ -14,6 +14,7 @@
 """Security Operations MCP tools package."""
 
 from .curated_rules_management import *
+from .dashboard_management import *
 from .data_table_management import *
 from .entity_lookup import *
 from .feed_management import *
